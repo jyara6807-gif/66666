@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الرسالة الإخبارية - العلا الرقمية</title>
+
+<!-- خط عربي احترافي -->
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+    font-family: 'Cairo', sans-serif;
+    direction: rtl;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to bottom, #f7efe5, #e8d8c3);
+}
+
+/* الحاوية الرئيسية */
+.container {
+    width: 90%;
+    max-width: 950px;
+    margin: 30px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* حركة ظهور */
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+header {
+    text-align: center;
+    background: linear-gradient(to right, #9c7b4f, #c8a96a);
+    color: white;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+header p {
+    margin-top: 8px;
+    font-size: 18px;
+}
+
+/* الأقسام */
+.section {
+    margin-top: 25px;
+    padding: 18px;
+    border-radius: 10px;
+    background-color: #fffaf3;
+    transition: 0.3s;
+    border: 1px solid #e5d5c2;
+}
+
+.section:hover {
+    transform: scale(1.02);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+h2 {
+    color: #9c7b4f;
+}
+
+/* الصورة */
+img {
+    width: 100%;
+    border-radius: 12px;
+    margin-top: 10px;
+}
+
+/* الجدول */
+table {
+    width: 100%;
+    margin-top: 15px;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #9c7b4f;
+    color: white;
+}
+
+td {
+    background-color: #fdf6ec;
+    border-bottom: 1px solid #e0d2c1;
+}
+
+/* الزر */
+button {
+    background: linear-gradient(to right, #c8a96a, #9c7b4f);
+    color: white;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    margin-top: 15px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+/* التذييل */
+footer {
+    text-align: center;
+    margin-top: 25px;
+    padding: 12px;
+    background-color: #9c7b4f;
+    color: white;
+    border-radius: 10px;
+}
+
+/* استجابة للشاشات الصغيرة */
+@media (max-width: 600px) {
+    body {
+        font-size: 14px;
+    }
+
+    header p {
+        font-size: 14px;
+    }
+
+    button {
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+<h1>النشرة الرقمية لمدينة العلا</h1>
+<p>العراقة التاريخية برؤية مستقبلية وطنية</p>
+</header>
+
+<div class="section">
+<h2>خبر اليوم</h2>
+<p>
+أطلقت العلا منصة سياحية رقمية تعتمد على تقنيات الواقع الافتراضي لتمكين الزوار من استكشاف مدائن صالح وجبل الفيل بطريقة تفاعلية حديثة.
+</p>
+</div>
+
+<div class="section">
+<h2>مشروع تنموي</h2>
+<p>
+تطوير أنظمة النقل الذكي والطاقة المستدامة في العلا دعماً لرؤية المملكة 2030 وتحقيق تنمية سياحية مستدامة.
+</p>
+</div>
+
+<div class="section">
+<h2>فعالية وطنية</h2>
+<p>
+تنظيم فعاليات ثقافية عالمية ضمن موسم شتاء طنطورة لتعزيز مكانة العلا كوجهة ثقافية وسياحية رائدة.
+</p>
+</div>
+
+
+<div class="section">
+<h2>صورة من العلا</h2>
+<img src="https://i.pinimg.com/1200x/30/13/92/30139235eb92fae81484f2df6684c9b9.jpg" alt="جبل الفيل في العلا">
+</div>
+
+
+
+
+<div class="section">
+<h2>أبرز الأخبار</h2>
+<table>
+<tr>
+<th>عنوان الخبر</th>
+<th>الوصف المختصر</th>
+</tr>
+<tr>
+<td>حماية التراث</td>
+<td>تطبيق تقنيات رقمية حديثة للحفاظ على المواقع الأثرية.</td>
+</tr>
+<tr>
+<td>الاستدامة البيئية</td>
+<td>مبادرات لخفض الانبعاثات وزيادة المساحات الخضراء.</td>
+</tr>
+</table>
+
+<button onclick="alert('شكراً لاهتمامك بمتابعة أخبار العلا 🌟')">
+تفاعل مع النشرة
+</button>
+
+<footer>
+إعداد الطالبة: يارا | المجموعة النجوم
+</footer>
+
+</div>
+
+</body>
+</html>
